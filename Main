@@ -14609,11 +14609,11 @@ Main = (function()
 		return function() error("Cannot run in Roblox Studio!") end
 	end
 	
-	local Params = {
-		RepoURL = "https://raw.githubusercontent.com/luau/SynSaveInstance/main/",
-		SSI = "saveinstance",
-	}
-	local synsaveinstance = loadstring(oldgame:HttpGet(Params.RepoURL .. Params.SSI .. ".luau", true), Params.SSI)()
+local Params = {
+    RepoURL = "https://raw.githubusercontent.com/swlrzl/DexDependencies/refs/heads/main/",
+    SSI = "saveinstance",
+}
+local synsaveinstance = loadstring(oldgame:HttpGet(Params.RepoURL .. Params.SSI .. ".luau?cachebust=20261221", true), Params.SSI)()
 	
 	   local function wrappedsaveinstance(obj, filepath, options)
     -- Ensure the options table exists
